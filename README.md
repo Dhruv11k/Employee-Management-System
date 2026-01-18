@@ -1,30 +1,28 @@
-# Employment Management System
+# Employment Management System (C++)
 
 ## Overview
-The Employment Management System is a simple console-based application designed to manage employee records efficiently. It provides functionality to store and retrieve employee information using file handling for persistent storage.
+The Employment Management System is a simple console-based application developed in C++ to manage employee records efficiently. It allows users to add and view employee details using a clean, menu-driven interface.
 
 ---
 
 ## Features
 - Add employee details (ID, Name, Department)
-- View stored employee records
-- Persistent data storage using text files
-- Menu-driven and user-friendly interface
-- Clean and modular code structure
+- View all stored employee records
+- Object-Oriented design using classes
+- Simple and user-friendly console interface
 
 ---
 
 ## Technologies Used
-- Java / Python
-- Object-Oriented Programming
-- File Handling (Text Files)
-- Console-Based Application
+- C++
+- Object-Oriented Programming (OOP)
+- STL (`vector`)
+- Console-based application
 
 ---
 
 ## How to Run
 
-### Java
+### Compile
 ```bash
-javac EmploymentManagementSystem.java
-java EmploymentManagementSystem
+g++ main.cpp -o ems
